@@ -465,6 +465,42 @@ const PRESETS = [
   {id:"high-bw",name:"High Contrast B&W",cat:"BLACK & WHITE",desc:"Punchy mono",params:{exposure:0,contrast:22,highlights:-14,shadows:-6,blacks:-10,whites:8,saturation:-100,grain:10,vignette:6}},
   {id:"soft-bw",name:"Soft B&W",cat:"BLACK & WHITE",desc:"Soft, fine grain",params:{exposure:0.04,contrast:2,highlights:-6,shadows:10,saturation:-100,fade:6,grain:8}},
   {id:"fineart-bw",name:"Fine Art B&W",cat:"BLACK & WHITE",desc:"Lifted blacks, matte",params:{exposure:0,contrast:6,highlights:-8,shadows:12,blacks:12,saturation:-100,fade:12,grain:7,vignette:5}},
+  // ——— 新增 CAMERA 扩展 ———
+  {id:"olympus-natural",name:"Olympus Natural Inspired",cat:"CAMERA",desc:"Balanced mids, natural Olympus",params:{exposure:0.02,contrast:5,highlights:-10,shadows:6,whites:2,blacks:-2,saturation:3,vibrance:5,temperature:2,tint:-1,grain:3,fade:2}},
+  {id:"pentax-vintage",name:"Pentax Vintage Inspired",cat:"CAMERA",desc:"Warm fade, Pentax vintage",params:{exposure:0.04,contrast:6,highlights:-12,shadows:10,saturation:-2,vibrance:3,temperature:6,tint:1,fade:10,grain:8,vignette:5}},
+  {id:"contax-t2",name:"Contax T2 Inspired",cat:"CAMERA",desc:"Soft contrast, Contax T2",params:{exposure:0.03,contrast:-2,highlights:-8,shadows:12,saturation:2,vibrance:4,temperature:3,tint:0,fade:8,grain:6}},
+  {id:"mamiya-airy",name:"Mamiya Inspired",cat:"CAMERA",desc:"Mamiya medium format airy",params:{exposure:0.07,contrast:-4,highlights:-6,shadows:14,saturation:-4,vibrance:5,temperature:2,tint:1,fade:12,grain:5}},
+  {id:"phaseone-detail",name:"Phase One Inspired",cat:"CAMERA",desc:"High detail, Phase One",params:{exposure:0,contrast:8,highlights:-14,shadows:4,whites:6,blacks:-2,saturation:6,vibrance:4,temperature:1,tint:0,grain:2}},
+  {id:"fuji-provia",name:"Fujifilm Provia Inspired",cat:"CAMERA",desc:"Provia natural vivid",params:{exposure:0,contrast:7,highlights:-10,shadows:4,saturation:8,vibrance:6,temperature:1,tint:-1,grain:4}},
+  {id:"leica-m10m",name:"Leica M Monochrom Inspired",cat:"BLACK & WHITE",desc:"Leica M monochrom, fine grain",params:{exposure:0.02,contrast:10,highlights:-6,shadows:6,whites:4,blacks:-4,saturation:-100,grain:8,grainSize:5,fade:2,vignette:4}},
+  // ——— FILM 扩展 ———
+  {id:"agfa-vista",name:"Agfa Vista Inspired",cat:"FILM",desc:"Muted warm Agfa",params:{exposure:0.02,contrast:6,highlights:-14,shadows:8,saturation:-6,vibrance:2,temperature:5,tint:1,fade:8,grain:9}},
+  {id:"cinestill-800t",name:"Cinestill 800T Inspired",cat:"CINEMA",desc:"Tungsten halation, Cinestill",params:{exposure:0,contrast:8,highlights:-10,shadows:10,saturation:10,vibrance:6,temperature:-6,tint:-2,grain:12,vignette:6,fade:4}},
+  {id:"kodak-trix400",name:"Kodak Tri-X 400 Inspired",cat:"BLACK & WHITE",desc:"Tri-X grainy mono",params:{exposure:0,contrast:16,highlights:-8,shadows:6,blacks:-8,whites:8,saturation:-100,grain:16,grainSize:7,fade:2,vignette:5}},
+  {id:"fuji-superia",name:"Fuji Superia Inspired",cat:"FILM",desc:"Superia consumer vivid",params:{exposure:0.03,contrast:9,highlights:-10,shadows:4,saturation:12,vibrance:8,temperature:3,tint:-1,grain:7}},
+  {id:"ektachrome-inspired",name:"Ektachrome Inspired",cat:"FILM",desc:"Cool slide, Ektachrome",params:{exposure:0,contrast:10,highlights:-12,shadows:-2,saturation:8,vibrance:4,temperature:-4,tint:1,grain:4,fade:2}},
+  {id:"lomo-vivid",name:"Lomo Vivid Inspired",cat:"VINTAGE",desc:"Lomo saturated vignette",params:{exposure:0.05,contrast:10,highlights:-8,shadows:6,saturation:16,vibrance:10,temperature:2,tint:-2,grain:10,vignette:14,fade:6}},
+  // ——— CINEMA 扩展 ———
+  {id:"blade-runner",name:"Blade Runner Inspired",cat:"CINEMA",desc:"Neon noir, Blade Runner",params:{exposure:-0.08,contrast:14,highlights:-16,shadows:10,saturation:6,vibrance:5,temperature:-5,tint:-6,grain:8,vignette:12,fade:3}},
+  {id:"wes-anderson",name:"Wes Anderson Inspired",cat:"CINEMA",desc:"Pastel symmetry, Wes Anderson",params:{exposure:0.06,contrast:-2,highlights:-8,shadows:12,saturation:-8,vibrance:2,temperature:4,tint:2,fade:12,grain:4,vignette:3}},
+  {id:"noir-cinema",name:"Noir Cinema",cat:"CINEMA",desc:"High contrast B&W noir",params:{exposure:-0.06,contrast:18,highlights:-12,shadows:-6,blacks:-12,whites:8,saturation:-100,grain:10,vignette:10,fade:4}},
+  {id:"nordic-cinema",name:"Nordic Cinema",cat:"CINEMA",desc:"Cold minimal, Nordic",params:{exposure:-0.04,contrast:4,highlights:-10,shadows:8,saturation:-14,vibrance:-2,temperature:-10,tint:1,fade:8,grain:6,vignette:6}},
+  // ——— PORTRAIT 扩展 ———
+  {id:"korean-soft",name:"Korean Soft Inspired",cat:"PORTRAIT",desc:"Airy skin, Korean soft",params:{exposure:0.1,contrast:-6,highlights:-10,shadows:16,saturation:-6,vibrance:8,temperature:3,tint:1,fade:12,grain:3}},
+  {id:"studio-clean",name:"Studio Clean Portrait",cat:"PORTRAIT",desc:"Neutral studio clean",params:{exposure:0.04,contrast:4,highlights:-8,shadows:6,whites:4,blacks:-2,saturation:2,vibrance:4,temperature:0,tint:0,grain:2}},
+  {id:"cinematic-portrait",name:"Cinematic Portrait",cat:"PORTRAIT",desc:"Warm depth, cinematic",params:{exposure:0,contrast:8,highlights:-14,shadows:10,saturation:4,vibrance:6,temperature:6,tint:-1,grain:6,vignette:6,fade:6}},
+  {id:"natural-light-portrait",name:"Natural Light Portrait",cat:"PORTRAIT",desc:"Soft window light",params:{exposure:0.06,contrast:-2,highlights:-6,shadows:10,saturation:-2,vibrance:5,temperature:2,tint:0,fade:8,grain:4}},
+  // ——— STREET 扩展 ———
+  {id:"tokyo-night",name:"Tokyo Night Inspired",cat:"STREET",desc:"Neon teal, Tokyo night",params:{exposure:-0.1,contrast:12,highlights:-12,shadows:14,saturation:12,vibrance:8,temperature:-6,tint:-4,grain:10,vignette:8,fade:2}},
+  {id:"berlin-mono",name:"Berlin Mono Street",cat:"STREET",desc:"Stark mono, Berlin",params:{exposure:-0.04,contrast:20,highlights:-16,shadows:-8,blacks:-10,saturation:-100,grain:12,grainSize:6,vignette:7}},
+  {id:"paris-soft",name:"Paris Soft Street",cat:"STREET",desc:"Pastel soft, Paris",params:{exposure:0.04,contrast:-4,highlights:-6,shadows:12,saturation:-8,vibrance:2,temperature:3,tint:1,fade:14,grain:5,vignette:4}},
+  {id:"mumbai-vivid",name:"Mumbai Vivid Street",cat:"STREET",desc:"Vivid color, Mumbai",params:{exposure:0,contrast:12,highlights:-8,shadows:2,saturation:16,vibrance:10,temperature:4,tint:-1,grain:6,vignette:5}},
+  // ——— B&W / VINTAGE 扩展 ———
+  {id:"platinum-bw",name:"Platinum B&W",cat:"BLACK & WHITE",desc:"Soft highlight, platinum",params:{exposure:0.02,contrast:6,highlights:-6,shadows:10,blacks:8,whites:4,saturation:-100,grain:8,fade:10,vignette:4}},
+  {id:"infrared-bw",name:"Infrared B&W",cat:"BLACK & WHITE",desc:"Dreamy glow, infrared",params:{exposure:0.06,contrast:10,highlights:-10,shadows:12,saturation:-100,grain:10,fade:6,vignette:6,whites:6}},
+  {id:"sepia-inspired",name:"Sepia Inspired",cat:"VINTAGE",desc:"Warm sepia, vintage",params:{exposure:0.04,contrast:8,highlights:-8,shadows:8,temperature:12,tint:4,saturation:-60,grain:8,fade:8,vignette:6}},
+  {id:"seventies-fade",name:"70s Fade Inspired",cat:"VINTAGE",desc:"Warm memory, 70s",params:{exposure:0.06,contrast:-4,highlights:-6,shadows:14,blacks:8,saturation:-8,vibrance:-2,temperature:8,tint:2,fade:18,grain:10,vignette:8}},
+  {id:"eighties-vibe",name:"80s Vibe Inspired",cat:"VINTAGE",desc:"Saturated pop, 80s",params:{exposure:0.02,contrast:12,highlights:-8,shadows:2,saturation:14,vibrance:8,temperature:4,tint:-2,grain:8,vignette:6,fade:4}},
 ];
 const HSL_COLORS = ["Red","Orange","Yellow","Green","Aqua","Blue","Purple","Magenta"];
 </script>
